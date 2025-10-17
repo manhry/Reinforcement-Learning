@@ -1,0 +1,12 @@
+{
+  "env": "FrozenLake-v1",
+  "is_slippery": false,
+  "episodes": 10000,
+  "max_steps": 100,
+  "alpha": 0.1,
+  "gamma": 0.99,
+  "epsilon": 1.0,
+  "min_epsilon": 0.01,
+  "decay": 0.999,
+  "seed": 42
+}

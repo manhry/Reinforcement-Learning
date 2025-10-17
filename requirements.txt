@@ -1,0 +1,6 @@
+numpy
+gymnasium[toy_text]
+matplotlib
+pandas
+imageio
+python-pptx
